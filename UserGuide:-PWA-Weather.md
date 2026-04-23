@@ -12,7 +12,7 @@ Weather 2026 is a Progressive Web Application (PWA) built a the Front-End Web De
 To run this project locally, ensure you have the Ionic CLI version 7.0 or above and Node.js installed.
 
 **CLONE THE REPOSITORY**
-> git clone []
+> git clone https://github.com/smudgep/WeatherApp.git
 
 **INSTALL DEPENDENCIES**
 > npm install
