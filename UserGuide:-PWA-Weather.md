@@ -17,6 +17,9 @@ To run this project locally, ensure you have the Ionic CLI version 7.0 or above 
 **INSTALL DEPENDENCIES**
 > npm install
 
+**CHANGE DIRECTORY**
+> cd weatherApp
+
 **LAUNCH APP**
 > ionic serve
 
